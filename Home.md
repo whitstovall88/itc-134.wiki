@@ -1,5 +1,20 @@
 Welcome to the itc-134 wiki!
 
+# Quarter Lecture Concepts
+
+[[FileSystems]]
+
+[[ProcessManagement]]
+
+[[Permissions]]
+
+[[Network]]
+
+[[Resources]]: CPU, Mem, Disk
+
+[[Abstractions]]: Zones, Containers, Javas, VMs
+
+
 1/5 Operating Systems
 
 File system (hw) HD, CDrom, USB, network, Google Drive/Dropbox/One Drive, encrypted file drives (Tresser, Spiderrock)
